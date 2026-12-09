@@ -1,0 +1,19 @@
+# robots.txt for STAR SUD - Powered by Hoska Dev
+# https://starsud.site/
+
+User-agent: *
+Allow: /
+Allow: /blog/
+Allow: /blog/*
+
+Disallow: /api/
+Disallow: /admin/
+
+# Sitemap
+Sitemap: https://starsud.site/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Company Info
+# Developed by Hoska Dev - https://hoskadev.com/
